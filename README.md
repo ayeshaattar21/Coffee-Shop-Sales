@@ -1,3 +1,6 @@
+[coffeee sales.xlsx](https://github.com/user-attachments/files/36039006/coffeee.sales.xlsx)
+<img width="1920" height="864" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/34833676-7385-46c2-b62a-056fd93f0023" />
+<img width="1920" height="864" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/788e9ebc-5814-463b-88d9-23729c9585d5" />
 # Coffee-Shop-Sales
 # Coffee Shop Sales Analysis
 
